@@ -1,20 +1,20 @@
 {
-  "name": "langchain_llama_cpp",
-  "package": "langchain-llama-cpp",
-  "version": "1.0.0",
-  "title": "مكتبة langchain_llama_cpp — مكتبة langchain_llama_cpp للغة APL للغة APL",
-  "description": "مكتبة langchain_llama_cpp للغة APL. كلمات عربية للغة APL تلف حزمة langchain_llama_cpp.",
-  "entry": "langchain_llama_cpp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langchain-llama-cpp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langchain_llama_cpp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_llama_cpp"
+ "name": "langchain_llama_cpp",
+ "package": "langchain-llama-cpp",
+ "version": "1.0.0",
+ "title": "مكتبة langchain_llama_cpp للغة APL",
+ "description": "مكتبة langchain_llama_cpp للغة APL. كلمات عربية للغة APL تلف حزمة langchain_llama_cpp.",
+ "entry": "langchain_llama_cpp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langchain-llama-cpp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langchain_llama_cpp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langchain_llama_cpp"
 }
